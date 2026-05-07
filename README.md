@@ -1,4 +1,4 @@
-# 📝 Notes — A Collaborative Note-Sharing App
+# Notes — A Collaborative Note-Sharing App
 
 A beautiful, full-stack note-taking and sharing application inspired by Google Keep and Apple Notes. Create accounts, take notes, and share them with other users in real time.
 
@@ -9,7 +9,7 @@ A beautiful, full-stack note-taking and sharing application inspired by Google K
 
 ---
 
-## ✨ Features
+## Features
 
 - **User Authentication** — Sign up and sign in with email & password (JWT-based sessions, bcrypt-hashed passwords)
 - **Create & Edit Notes** — Rich note input with titles, body text, and color coding
@@ -24,7 +24,7 @@ A beautiful, full-stack note-taking and sharing application inspired by Google K
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer      | Technology                  |
 | ---------- | --------------------------- |
@@ -37,7 +37,7 @@ A beautiful, full-stack note-taking and sharing application inspired by Google K
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -65,7 +65,7 @@ This starts **both** the frontend (Vite on `http://localhost:5173`) and the back
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 notessharingapp/
@@ -84,7 +84,7 @@ notessharingapp/
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint                  | Description              | Auth Required |
 | ------ | ------------------------- | ------------------------ | ------------- |
@@ -98,7 +98,7 @@ notessharingapp/
 
 ---
 
-## 🤝 How Sharing Works
+## How Sharing Works
 
 1. Create a note on your dashboard
 2. Click the **Share** icon on the note card
@@ -107,6 +107,6 @@ notessharingapp/
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
