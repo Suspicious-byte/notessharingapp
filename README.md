@@ -1,4 +1,4 @@
-# Notes — A Collaborative Note-Sharing App
+# Notes Hub — A Collaborative Note-Sharing App
 
 A beautiful, full-stack note-taking and sharing application inspired by Google Keep and Apple Notes. Create accounts, take notes, and share them with other users in real time.
 

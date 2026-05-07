@@ -59,7 +59,7 @@ const Login = ({ onLogin }) => {
         display: 'flex', flexDirection: 'column', alignItems: 'center'
       }}>
         <StickyNote size={48} color="var(--accent-primary)" style={{ marginBottom: '16px' }} />
-        <h1 style={{ marginBottom: '32px', fontSize: '24px' }}>{isSignUp ? 'Create an Account' : 'Sign in to Notes'}</h1>
+        <h1 style={{ marginBottom: '32px', fontSize: '24px' }}>{isSignUp ? 'Create an Account' : 'Sign in to Notes Hub'}</h1>
         
         {error && <div style={{ color: 'var(--danger)', marginBottom: '16px', fontSize: '14px' }}>{error}</div>}
 
@@ -133,7 +133,7 @@ const Header = ({ toggleSidebar, searchQuery, setSearchQuery, onRefresh, isRefre
       </button>
       <div className="logo-container">
         <StickyNote className="logo-icon" size={28} />
-        <span className="logo-text">Notes</span>
+        <span className="logo-text">Notes Hub</span>
       </div>
     </div>
     
